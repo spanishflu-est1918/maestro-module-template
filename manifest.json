@@ -1,0 +1,8 @@
+{
+  "id": "test-external",
+  "name": "Test External Module",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Test",
+  "description": "A minimal external module to validate the loading mechanism"
+}
